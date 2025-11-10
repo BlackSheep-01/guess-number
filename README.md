@@ -4,7 +4,7 @@
 A number guessing game where the player has to guess the correct number between 1 and 50. Demonstrates DOM manipulation using Javascript. 
 
 
-## Live Demo: [Guess my number](https://cms-app.infinityfreeapp.com/)
+## Live Demo: [Guess my number](https://blacksheep-01.github.io/guess-number/)
 
 
 ## 🚀 Features :
